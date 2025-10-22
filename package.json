@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://<YOUR_GITHUB_USERNAME>.github.io/planning-poker",
+  "homepage": "https://suryap-sme.github.io/planning-poker",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
@@ -23,6 +23,7 @@
     "socket.io-client": "^4.7.2"
   },
   "devDependencies": {
+    "@types/node": "^24.9.1",
     "@types/react": "^18.2.15",
     "@types/react-dom": "^18.2.7",
     "@types/socket.io-client": "^3.0.0",
